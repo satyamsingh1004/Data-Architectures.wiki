@@ -17,4 +17,32 @@ A data mesh model prevents data silos from forming around central engineering te
 * Strengthened security and compliance
 Data mesh architectures enforce data security policies both within and between domains. They provide centralized monitoring and auditing of the data sharing process. For example, you can enforce log and trace data requirements on all domains. Your auditors can observe the usage and frequency of data access.
 
+### What are the principles of data mesh architecture?
+* Distributed domain-driven architecture
+The data mesh approach proposes that data management responsibility is organized around business functions or domains. Domain teams are responsible for collecting, transforming, and providing data related to or created by their business functions. Instead of domain data flowing from data sources into a central data platform, a specific team hosts and serves its datasets in an easily consumable way. For example, a retailer could have a clothing domain with data about their clothing products and a website behavior domain that contains site visitor behavior analytics.
+
+* Data as a product
+For a data mesh implementation to be successful, every domain team needs to apply product thinking to the datasets they provide. They must consider their data assets as their products and the rest of the organization's business and data teams as their customers.
+
+For the best user experience, the domain data products should have the following basic qualities.
+
+Discoverable
+Each data product registers itself with a centralized data catalog for easy discoverability.
+
+Addressable
+Every data product should have a unique address that helps data consumers access it programmatically. The address typically follows centrally decided naming standards within the organization.
+
+Trustworthy
+Data products define acceptable service-level objectives around how closely the data reflects the reality of the events it documents. For example, the orders domain could publish data after verifying a customer’s address and phone number.
+
+Self-describing
+All data products have well-described syntax and semantics that follow standard naming conventions determined by the organization.
+
+* Self-serve data infrastructure
+A distributed data architecture requires every domain to set up its own data pipeline to clean, filter, and load its own data products. A data mesh introduces the concept of a self-serve data platform to avoid duplication of efforts. Data engineers set up technologies so that all business units can process and store their data products. Self-serve infrastructure thus allows a division of responsibility. Data engineering teams manage the technology while business teams manage the data.
+
+* Federated data governance
+Data mesh architectures implement security as a shared responsibility within the organization. Leadership determines global standards and policies that you can apply across domains. At the same time, the decentralized data architecture allows a large degree of autonomy on standards and policy implementation within the domain.
+
+
 
