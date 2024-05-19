@@ -23,6 +23,11 @@ A data mesh model prevents data silos from forming around central engineering te
 Data mesh architectures enforce data security policies both within and between domains. They provide centralized monitoring and auditing of the data sharing process. For example, you can enforce log and trace data requirements on all domains. Your auditors can observe the usage and frequency of data access.
 
 ### What are the principles of data mesh architecture?
+Data domains
+Data products
+Self-serve platforms
+Federated governance
+
 * Distributed domain-driven architecture
 The data mesh approach proposes that data management responsibility is organized around business functions or domains. Domain teams are responsible for collecting, transforming, and providing data related to or created by their business functions. Instead of domain data flowing from data sources into a central data platform, a specific team hosts and serves its datasets in an easily consumable way. For example, a retailer could have a clothing domain with data about their clothing products and a website behavior domain that contains site visitor behavior analytics.
 
