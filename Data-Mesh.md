@@ -6,6 +6,8 @@
 
 * A data mesh is an architectural and organizational framework which treats data as a product. In this framework, data products are developed by the teams that best understand that data, and who follow an organization-wide set of data governance standards. Once data products are deployed to the data mesh, distributed teams in an organization can discover and access data that's relevant to their needs more quickly and efficiently.
 
+*  Data platforms are commonly still implemented as monolithic solutions, where a single team is the platform provider and the team is doing data integration. Smaller organizations and organizations that have a high degree of centralization from a team setup perspective can use a single team. However, a larger organization using only a single team often creates a bottleneck.
+
 ### What are the benefits of a data mesh?
 Data mesh architecture empowers business units to have high autonomy and ownership of their data domain. 
 The benefits of data mesh architecture are given below.
